@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "quiet_hud:gui/blank",
+      "sprite": "quiet_hud:blank"
+    }
+  ]
+}

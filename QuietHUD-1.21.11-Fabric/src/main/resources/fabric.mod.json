@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "quiet_hud",
+  "version": "${version}",
+  "name": "Quiet HUD",
+  "description": "Independently hides the selected hotbar slot highlight and held-item name tooltip.",
+  "authors": ["QuietHUD"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.quiet.hud.QuietHudClient"],
+    "modmenu": ["dev.quiet.hud.QuietHudModMenu"]
+  },
+  "mixins": [
+    {
+      "config": "quiet_hud.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  },
+  "suggests": {
+    "modmenu": ">=17.0.1"
+  }
+}
